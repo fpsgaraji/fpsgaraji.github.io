@@ -103,13 +103,13 @@ const AYAR = {
   <div class="reviews" id="rv-list"></div>
   <div class="rv-form card">
     <h3>Değerlendirme yaz</h3>
-    <p class="mut" style="font-size:14px;margin-top:4px">Yalnızca satın alanlar değerlendirebilir. Sipariş numaran ve e-postan yalnızca doğrulama için kullanılır, <b>yayınlanmaz</b>.</p>
+    <p class="mut" style="font-size:14px;margin-top:4px">Yalnızca satın alanlar değerlendirebilir. Telefonun ve e-postan yalnızca alıcı olduğunu doğrulamak için kullanılır, <b>yayınlanmaz</b>.</p>
     <div class="rv-rate" id="rv-rate" aria-label="Puan ver"><span data-s="1">★</span><span data-s="2">★</span><span data-s="3">★</span><span data-s="4">★</span><span data-s="5">★</span></div>
     <div class="rv-row">
       <input id="rv-isim" placeholder="İsmin (yorumda görünür)" maxlength="40" autocomplete="name">
       <input id="rv-email" type="email" placeholder="Siparişteki e-postan" maxlength="120" autocomplete="email">
     </div>
-    <input id="rv-siparis" placeholder="Shopier sipariş numaran" maxlength="40">
+    <input id="rv-telefon" type="tel" inputmode="tel" placeholder="Siparişteki cep telefonun (05XX XXX XX XX)" maxlength="20" autocomplete="tel">
     <textarea id="rv-yorum" placeholder="Programı nasıl buldun? Deneyimini yaz…" maxlength="600"></textarea>
     <button class="btn pri" id="rv-gonder">Değerlendirmeyi gönder</button>
     <div class="rv-msg" id="rv-msg"></div>
@@ -206,11 +206,11 @@ document.querySelectorAll('[data-yil]').forEach(e => e.textContent = new Date().
     if (!puan) { msg.className = 'rv-msg err'; msg.textContent = 'Önce yıldızla puan ver.'; return; }
     btn.disabled = true; msg.className = 'rv-msg'; msg.textContent = 'Gönderiliyor…';
     try {
-      var r = await fetch(API + '/degerlendirme', { method:'POST', headers:{'content-type':'application/json'}, body: JSON.stringify({ isim: val('rv-isim'), email: val('rv-email'), siparis: val('rv-siparis'), yorum: val('rv-yorum'), puan: puan }) });
+      var r = await fetch(API + '/degerlendirme', { method:'POST', headers:{'content-type':'application/json'}, body: JSON.stringify({ isim: val('rv-isim'), email: val('rv-email'), telefon: val('rv-telefon'), yorum: val('rv-yorum'), puan: puan }) });
       var d = await r.json();
       msg.className = 'rv-msg ' + (d.ok ? 'ok' : 'err');
       msg.textContent = d.ok ? d.message : (d.error || 'Gönderilemedi.');
-      if (d.ok) { ['rv-isim','rv-email','rv-siparis','rv-yorum'].forEach(function(i){ document.getElementById(i).value=''; }); puan = 0; paintTo(0); }
+      if (d.ok) { ['rv-isim','rv-email','rv-telefon','rv-yorum'].forEach(function(i){ document.getElementById(i).value=''; }); puan = 0; paintTo(0); }
     } catch (e) { msg.className = 'rv-msg err'; msg.textContent = 'Bağlantı kurulamadı, az sonra tekrar dene.'; }
     btn.disabled = false;
   };

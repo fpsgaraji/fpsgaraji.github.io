@@ -178,7 +178,18 @@ document.querySelectorAll('[data-surum]').forEach(e => e.textContent = AYAR.suru
 document.querySelectorAll('[data-eposta]').forEach(a => { a.href = 'mailto:' + AYAR.eposta; if (!a.textContent) a.textContent = AYAR.eposta; });
 document.querySelectorAll('[data-yil]').forEach(e => e.textContent = new Date().getFullYear());
 // fpsgaraji.com/#setup-acilmiyor gibi bağlantılarda soru açık gelsin
-{ const s = location.hash.length > 1 && document.getElementById(location.hash.slice(1)); if (s && s.matches('.faq details')) { s.open = true; s.scrollIntoView(); } }
+{
+  const s = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+  if (s && s.matches('.faq details')) {
+    s.open = true;
+    // yorumlar sonradan yüklenip sayfayı kaydırıyor: ziyaretçi dokunana kadar (en çok 6 sn) soruda kal
+    const git = () => s.scrollIntoView({ behavior: 'instant' });
+    const r = new ResizeObserver(git), dur = () => r.disconnect();
+    git(); r.observe(document.body);
+    ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(o => addEventListener(o, dur, { once: true, passive: true }));
+    setTimeout(dur, 6000);
+  }
+}
 </script>
 <a class="fdl" data-indir href="#" aria-label="FPS GARAJI indir">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>

@@ -43,7 +43,7 @@ const AYAR = {
       <a class="btn pri" data-indir href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>Ücretsiz indir</a>
       <a class="btn prem" href="#fiyat">Premium al</a>
     </div>
-    <small>Kurulum gerekmez · Analiz ve Temizleyici ücretsiz · <a href="#uyari" onclick="document.getElementById('uyari').open=true">Windows uyarı verirse?</a> · <a href="#setup-acilmiyor" onclick="document.getElementById('setup-acilmiyor').open=true">Setup açılmıyorsa?</a></small>
+    <small>Ücretsiz indir, hemen dene · Analiz ve Temizleyici ücretsiz · <a href="#uyari" onclick="document.getElementById('uyari').open=true">Windows uyarı verirse?</a> · <a href="#setup-acilmiyor" onclick="document.getElementById('setup-acilmiyor').open=true">Setup açılmıyorsa?</a></small>
     <div class="trust"><span><i></i><b>Her ayar geri alınır</b></span><span><i></i><b>Geri yükleme noktası</b> otomatik</span><span><i></i>Kişisel veri <b>gönderilmez</b></span></div>
   </div>
   <img class="logo" src="logo_512.png" alt="FPS GARAJI logosu">
@@ -150,7 +150,7 @@ const AYAR = {
         <li>Virüs adı yazmıyorsa <a href="/indir/FPSGarajiApp.zip">kurulumsuz sürümü indir</a> (ZIP, yaklaşık 50 MB). ZIP'e sağ tıklayıp <b>"Tümünü ayıkla"</b> de, açılan klasördeki <b>FPSGaraji.exe</b>'yi çalıştır. Program aynıdır, key'in bunda da çalışır.</li>
       </ol></details>
     <details><summary>İndirme başlamıyor ya da yarıda kalıyor?</summary><p>Bazı internet sağlayıcılarında GitHub'ın dosya sunucusu yavaş açılabiliyor. Bu durumda programı <a href="/indir/FPSGaraji_Setup.exe">yedek bağlantıdan indir</a>; dosya aynıdır. Programın içindeki tek tıkla güncelleme de takılırsa bu yedek adresi kendiliğinden dener.</p></details>
-    <details><summary>Antivirüsüm veya Defender virüs uyarısı verdi?</summary><p>Optimizasyon programları Windows ayarlarını değiştirdiği için antivirüsler bazen yeni sürümleri yanlışlıkla şüpheli bulabilir. Her sürümü Microsoft'a inceletiyoruz. Uyarı alırsan dosyayı yalnızca <b>fpsgaraji.com</b>'dan indirdiğinden emin ol ve <a data-eposta href="#">bize yaz</a>; dosyayı tekrar inceletip sana dönüş yaparız. Başka sitelerden indirilen kopyalara güvenme.</p></details>
+    <details><summary>Antivirüsüm veya Defender virüs uyarısı verdi?</summary><p>Optimizasyon programları Windows ayarlarını değiştirdiği için antivirüsler bazen yeni sürümleri yanlışlıkla şüpheli bulabilir. Uyarı alırsan dosyayı yalnızca <b>fpsgaraji.com</b>'dan indirdiğinden emin ol ve <a data-eposta href="#">bize yaz</a>; dosyayı inceletip sana dönüş yaparız. Başka sitelerden indirilen kopyalara güvenme.</p></details>
     <details><summary>Key kaç bilgisayarda çalışır?</summary><p>Standart key tek bilgisayar içindir; ilk girildiği bilgisayara bağlanır. Sınırsız cihaz key'i istediğin kadar bilgisayarda çalışır. Etkinleştirirken bir kez internet gerekir, sonrasında internetsiz çalışır. İnternet sağlayıcın bağlantıyı engelliyorsa programdaki "İnternetsiz etkinleştir" ile de açabilirsin.</p></details>
     <details><summary>Key'imi ne zaman alırım?</summary><p>Shopier'den ödemen onaylandıktan sonra key, siparişte yazdığın e-posta adresine gönderilir. Gelmezse spam klasörünü kontrol et veya <a data-eposta href="#">bize yaz</a>.</p></details>
     <details><summary>Bilgisayarımı formatlarsam ya da parça değiştirirsem?</summary><p>Bize sipariş bilgilerinle yaz, key'ini yeni sisteme taşıyalım.</p></details>
@@ -168,6 +168,12 @@ const AYAR = {
   <span>© <span data-yil></span> FPS GARAJI · <a data-eposta href="#"></a></span>
   <div class="links"><a href="mesafeli-satis.html">Mesafeli Satış Sözleşmesi</a><a href="iade.html">İptal ve İade</a><a href="gizlilik.html">Gizlilik ve KVKK</a></div>
 </div></footer>
+
+<!-- Linkleri aşağıdaki betik atar; bu düğme betikten önce durmalı -->
+<a class="fdl" data-indir href="#" aria-label="FPS GARAJI indir">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+  <span>İndir</span>
+</a>
 
 <script>
 document.querySelectorAll('[data-indir]').forEach(a => a.href = AYAR.indir);
@@ -191,10 +197,6 @@ document.querySelectorAll('[data-yil]').forEach(e => e.textContent = new Date().
   }
 }
 </script>
-<a class="fdl" data-indir href="#" aria-label="FPS GARAJI indir">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
-  <span>İndir</span>
-</a>
 
 <script>
 (function () {

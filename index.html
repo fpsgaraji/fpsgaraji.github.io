@@ -13,7 +13,7 @@
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stil.css?v=2">
+<link rel="stylesheet" href="stil.css?v=3">
 </head>
 <body>
 <!-- Ayarlar: linkler hazır olunca yalnızca burayı değiştir -->
@@ -43,7 +43,7 @@ const AYAR = {
       <a class="btn pri" data-indir href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>Ücretsiz indir</a>
       <a class="btn prem" href="#fiyat">Premium al</a>
     </div>
-    <small>Kurulum gerekmez · Analiz ve Temizleyici ücretsiz · <a href="#uyari" onclick="document.getElementById('uyari').open=true">Windows uyarı verirse?</a></small>
+    <small>Kurulum gerekmez · Analiz ve Temizleyici ücretsiz · <a href="#uyari" onclick="document.getElementById('uyari').open=true">Windows uyarı verirse?</a> · <a href="#setup-acilmiyor" onclick="document.getElementById('setup-acilmiyor').open=true">Setup açılmıyorsa?</a></small>
     <div class="trust"><span><i></i><b>Her ayar geri alınır</b></span><span><i></i><b>Geri yükleme noktası</b> otomatik</span><span><i></i>Kişisel veri <b>gönderilmez</b></span></div>
   </div>
   <img class="logo" src="logo_512.png" alt="FPS GARAJI logosu">
@@ -143,6 +143,12 @@ const AYAR = {
     <details><summary>Güvenli mi? Bilgisayarıma zarar verir mi?</summary><p>Program yalnızca Windows'un kendi ayarlarını değiştirir; değişen her değerin eskisini kaydeder ve öncesinde geri yükleme noktası oluşturur. Güvenliği azaltan ayarlar (Defender, Bellek Bütünlüğü, Spectre korumaları) hiç uygulanmaz.</p></details>
     <details><summary>Ne kadar FPS artışı sağlar?</summary><p>Bilgisayara göre değişir. Ayarları zaten iyi olan bir sistemde fark küçük olur; kapalı XMP, yanlış güç planı veya arka plan kaydı açık olan sistemlerde belirgin olabilir. Bu yüzden programda Boost öncesi ve sonrası ölçen bir FPS testi var. Rakam vaat etmiyoruz, ölçmeni istiyoruz.</p></details>
     <details id="uyari"><summary>Windows "bilgisayarınızı korudu" diyor, ne yapmalıyım?</summary><p>Bu, Windows SmartScreen'in yeni ve henüz az indirilmiş programlar için gösterdiği bir uyarıdır, virüs uyarısı değildir. Mavi pencerede <b>"Ek bilgi"</b> yazısına, ardından çıkan <b>"Yine de çalıştır"</b> düğmesine tıklaman yeterli. Program indirildikçe Windows onu tanır ve bu uyarı kendiliğinden kalkar.</p></details>
+    <details id="setup-acilmiyor"><summary>Setup açılmıyor, "Windows belirtilen aygıta, yola veya dosyaya erişemedi" diyor?</summary><p>Bu pencere, bilgisayarındaki bir güvenlik ayarının kurulum dosyasını çalıştırmadığını gösterir. Antivirüsünü kapatma, şunları sırayla dene:</p>
+      <ol>
+        <li>İndirdiğin Setup'ı sil, <b>fpsgaraji.com</b>'dan yeniden indir ve İndirilenler klasöründen aç. USB bellekten ya da başkasının gönderdiği dosyadan kurma.</li>
+        <li>Yine açılmazsa <b>Windows Güvenliği &gt; Virüs ve tehdit koruması &gt; Koruma geçmişi</b>'ne bak. Başka bir antivirüs kullanıyorsan onun geçmişine bak. Virüs adı yazıyorsa ekran görüntüsünü <a data-eposta href="#">bize gönder</a>, dosyayı inceletelim.</li>
+        <li>Virüs adı yazmıyorsa <a href="/indir/FPSGarajiApp.zip">kurulumsuz sürümü indir</a> (ZIP, yaklaşık 50 MB). ZIP'e sağ tıklayıp <b>"Tümünü ayıkla"</b> de, açılan klasördeki <b>FPSGaraji.exe</b>'yi çalıştır. Program aynıdır, key'in bunda da çalışır.</li>
+      </ol></details>
     <details><summary>İndirme başlamıyor ya da yarıda kalıyor?</summary><p>Bazı internet sağlayıcılarında GitHub'ın dosya sunucusu yavaş açılabiliyor. Bu durumda programı <a href="/indir/FPSGaraji_Setup.exe">yedek bağlantıdan indir</a>; dosya aynıdır. Programın içindeki tek tıkla güncelleme de takılırsa bu yedek adresi kendiliğinden dener.</p></details>
     <details><summary>Antivirüsüm veya Defender virüs uyarısı verdi?</summary><p>Optimizasyon programları Windows ayarlarını değiştirdiği için antivirüsler bazen yeni sürümleri yanlışlıkla şüpheli bulabilir. Her sürümü Microsoft'a inceletiyoruz. Uyarı alırsan dosyayı yalnızca <b>fpsgaraji.com</b>'dan indirdiğinden emin ol ve <a data-eposta href="#">bize yaz</a>; dosyayı tekrar inceletip sana dönüş yaparız. Başka sitelerden indirilen kopyalara güvenme.</p></details>
     <details><summary>Key kaç bilgisayarda çalışır?</summary><p>Standart key tek bilgisayar içindir; ilk girildiği bilgisayara bağlanır. Sınırsız cihaz key'i istediğin kadar bilgisayarda çalışır. Etkinleştirirken bir kez internet gerekir, sonrasında internetsiz çalışır. İnternet sağlayıcın bağlantıyı engelliyorsa programdaki "İnternetsiz etkinleştir" ile de açabilirsin.</p></details>
@@ -171,6 +177,8 @@ document.querySelectorAll('[data-fiyat]').forEach(e => e.textContent = AYAR.fiya
 document.querySelectorAll('[data-surum]').forEach(e => e.textContent = AYAR.surum);
 document.querySelectorAll('[data-eposta]').forEach(a => { a.href = 'mailto:' + AYAR.eposta; if (!a.textContent) a.textContent = AYAR.eposta; });
 document.querySelectorAll('[data-yil]').forEach(e => e.textContent = new Date().getFullYear());
+// fpsgaraji.com/#setup-acilmiyor gibi bağlantılarda soru açık gelsin
+{ const s = location.hash.length > 1 && document.getElementById(location.hash.slice(1)); if (s && s.matches('.faq details')) { s.open = true; s.scrollIntoView(); } }
 </script>
 <a class="fdl" data-indir href="#" aria-label="FPS GARAJI indir">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>

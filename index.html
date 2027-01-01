@@ -5,239 +5,166 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FPS GARAJI Optimizer – Tek tıkla daha akıcı oyun</title>
 <meta name="description" content="FPS GARAJI Optimizer: Windows'u oyun için tek tıkla optimize eder, FPS'ini ölçer, BIOS ayarlarında adım adım yol gösterir. Her ayar tek tıkla geri alınır.">
-<meta property="og:title" content="FPS GARAJI Optimizer">
-<meta property="og:description" content="Tek tıkla daha akıcı oyun. Ücretsiz indir, farkı kendi FPS testinle gör.">
+<link rel="canonical" href="https://fpsgaraji.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FPS GARAJI Optimizer – Tek tıkla daha akıcı oyun">
+<meta property="og:description" content="FPS GARAJI Optimizer: Windows'u oyun için tek tıkla optimize eder, FPS'ini ölçer, BIOS ayarlarında adım adım yol gösterir. Her ayar tek tıkla geri alınır.">
 <meta property="og:image" content="https://fpsgaraji.com/logo_512.png">
 <meta property="og:url" content="https://fpsgaraji.com/">
-<meta name="theme-color" content="#07090e">
-<link rel="icon" href="logo.png">
+<meta property="og:locale" content="tr_TR">
+<meta name="theme-color" content="#07090d">
+<link rel="icon" href="/logo.png">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stil.css?v=3">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/stil.css?v=bd80db69">
+<link rel="preload" as="image" href="/img/e-boost.webp" imagesrcset="/img/e-boost-k.webp 900w, /img/e-boost.webp 1760w" imagesizes="(max-width:700px) 660px, 1240px">
 </head>
-<body>
-<!-- Ayarlar: linkler hazır olunca yalnızca burayı değiştir -->
-<script>
-const AYAR = {
-  indir: "https://github.com/fpsgaraji/fpsgaraji.github.io/releases/latest/download/FPSGaraji.zip", // indirme linki (kurulumsuz ZIP paketi)
-  shopier: "https://www.shopier.com/fpsgaraji/52630183", // Shopier ürün linki
-  fiyat: "280 TL",
-  dm: "https://ig.me/m/fpsgaraji",      // öğrenci indirimi talebi: Instagram DM
-  surum: "2.10.3",
-  eposta: "iletisim@fpsgaraji.com"
-};
-</script>
-
-<nav><div class="w">
-  <a class="brand" href="#"><img src="logo.png" alt="">FPS <span>GARAJI</span></a>
-  <div class="links"><a href="#ozellikler">Özellikler</a><a href="#nasil">Nasıl çalışır</a><a href="#fiyat">Fiyat</a><a href="#yorumlar" id="rv-nav" style="display:none">Yorumlar</a><a href="#sss">SSS</a><a href="/indir/UygulamaSilici.bat" download="UygulamaSilici.bat">Uygulama Silici İndir</a></div>
-  <a class="btn sm pri" data-indir href="#">Ücretsiz indir</a>
-</div></nav>
-
-<header class="hero"><div class="w">
-  <div>
-    <span class="tag">Windows 10 / 11 · Sürüm <b data-surum>2.10.3</b></span>
-    <h1>Oyununu <em>tek tıkla</em> akıcılaştır.</h1>
-    <p class="lead">FPS GARAJI Optimizer, Windows'u oyun için ayarlar, bilgisayarını tarayıp FPS kaybettiren sorunları bulur ve BIOS'ta adım adım yol gösterir. Farkı kendi FPS testinle görürsün; beğenmezsen her şey tek tıkla eski haline döner.</p>
-    <div class="cta">
-      <a class="btn pri" data-indir href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>Ücretsiz indir</a>
-      <a class="btn prem" href="#fiyat">Premium al</a>
-    </div>
-    <small>Ücretsiz indir, hemen dene · Analiz ve Temizleyici ücretsiz · <a href="#uyari" onclick="document.getElementById('uyari').open=true">Windows uyarı verirse?</a> · <a href="#setup-acilmiyor" onclick="document.getElementById('setup-acilmiyor').open=true">Program açılmıyorsa?</a></small>
-    <div class="trust"><span><i></i><b>Her ayar geri alınır</b></span><span><i></i><b>Geri yükleme noktası</b> otomatik</span><span><i></i>Kişisel veri <b>gönderilmez</b></span></div>
-  </div>
-  <img class="logo" src="logo_512.png" alt="FPS GARAJI logosu">
+<body class="ana">
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust" id="ust"><div class="w">
+  <a class="marka" href="/" aria-label="FPS GARAJI ana sayfa"><img src="/img/logo-96.webp" width="36" height="36" alt="">FPS <span>GARAJI</span></a>
+  <nav class="menu" id="menu" aria-label="Ana menü"><a href="/fiyat">Fiyat</a><a href="/teknoloji">Teknoloji</a><a href="/kurulum">Kurulum</a><a href="/rehberler/">Rehberler</a><a href="/oyunlar/">Oyunlar</a><a href="/uzman-ayari">Uzman Ayarı</a><a href="/sonuclar">Sonuçlar</a>
+    <a class="silici" href="/indir/UygulamaSilici.bat" download="UygulamaSilici.bat">Uygulama Silici</a></nav>
+  <div class="sag"><a class="silici" href="/indir/UygulamaSilici.bat" download="UygulamaSilici.bat">Uygulama Silici</a><a class="btn gumus sm" data-indir href="https://github.com/fpsgaraji/fpsgaraji.github.io/releases/latest/download/FPSGaraji.zip">Ücretsiz indir</a>
+    <button class="ham" id="ham" aria-label="Menüyü aç" aria-expanded="false" aria-controls="menu"><i></i><i></i></button></div>
 </div></header>
+<main id="icerik">
+
+<section class="giris">
+  <div class="huzme"><i></i></div>
+  <div class="w ic">
+    <a class="pill" href="/fiyat#ogrenci" data-pill><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg><span>Öğrenciye %30 indirim</span><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <h1>Oyununu tek tıkla<br>akıcılaştır</h1>
+    <p>Windows'u oyun için ayarlar, FPS kaybettiren sorunları bulur ve farkı kendi testinle gösterir. Beğenmezsen her şey eski haline döner.</p>
+    <div class="cta"><a class="btn gumus " data-indir href="https://github.com/fpsgaraji/fpsgaraji.github.io/releases/latest/download/FPSGaraji.zip">Ücretsiz indir</a><a class="btn cizgi" href="#fiyat">Premium al</a></div>
+    <small>Windows 10 ve 11 · Sürüm 2.10.3 · Analiz ücretsiz</small>
+  </div>
+  <div class="egik"><div class="lev"><img src="/img/e-boost.webp" srcset="/img/e-boost-k.webp 900w, /img/e-boost.webp 1760w" sizes="(max-width:700px) 660px, 1240px" width="1760" height="1100" alt="FPS GARAJI programının Boost ekranı"  decoding="async" fetchpriority="high"><div class="golge"></div><div class="nokta"></div></div></div>
+</section>
+
+<div class="cek" id="cekilis" hidden><div><h3>Premium key çekilişi</h3><p>Katılmak için Instagram gönderimize yorum yap. Kalan süre: <span class="sy"></span></p></div><a class="btn beyaz" href="https://www.instagram.com/fpsgaraji" target="_blank" rel="noopener">Çekilişe katıl</a></div>
+
+<section id="ekranlar"><div class="w">
+  <div class="bas"><h2>Oyun ne olursa olsun,<br>önce bilgisayarın hazır olsun</h2><p>Ekranlar programın kendisinden. Üstteki değerler örnektir, seninki farklı olur.</p></div>
+  <div class="sekme" role="tablist" aria-label="Program ekranları"><button role="tab" aria-selected="true"  data-y="<b>Cihazını seç, Boost'a bas.</b> Dengeli ya da Yarış modunda hangi ayarların uygulanacağını basmadan önce görürsün."><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Boost</button><button role="tab" aria-selected="false" tabindex="-1" data-y="<b>Bilgisayarın neden yavaş, önce onu bul.</b> Tek kanal RAM, kapalı XMP, eski sürücü gibi sorunları nedeniyle birlikte yazar."><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Analiz</button><button role="tab" aria-selected="false" tabindex="-1" data-y="<b>Farkı hissetmeye çalışma, ölç.</b> Boost öncesi ve sonrası aynı grafikte; ortalama, %1 ve %0.1 düşük FPS ile."><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>FPS testi</button><button role="tab" aria-selected="false" tabindex="-1" data-y="<b>Parçaların yük altında nasıl, gör.</b> Isınıp yavaşlıyor mu, hata veriyor mu? Sonuçlar Ekspertiz Raporu'na girer."><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4l3-8 5 16 3-8h5"/></svg>Donanım testi</button><button role="tab" aria-selected="false" tabindex="-1" data-y="<b>BIOS'ta kaybolma.</b> Anakart markana göre menü yolu ve vurgulu ekran görüntüleriyle adım adım."><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9.5 9.5h5v5h-5zM9 2v3M15 2v3M9 19v3M15 19v3M19 9h3M19 15h3M2 9h3M2 15h3"/></svg>BIOS</button><button role="tab" aria-selected="false" tabindex="-1" data-y="<b>Oyunlarını kendisi bulur.</b> Oyun açılınca performans oturumu başlar, oyun içi ayarları donanımına göre önerir."><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/></svg>Oyunlar</button></div>
+  <div class="mon bel"><div class="cer"><div class="gor-al"><img src="/img/e-boost.webp" srcset="/img/e-boost-k.webp 900w, /img/e-boost.webp 1760w" sizes="(max-width:700px) 94vw, 1000px" width="1760" height="1100" alt="Boost sekmesi: masaüstü ve laptop seçimi, Boost düğmesi, sıcaklık ve sistem durumu" loading="lazy" decoding="async" class="ac"><img src="/img/e-scan.webp" srcset="/img/e-scan-k.webp 900w, /img/e-scan.webp 1760w" sizes="(max-width:700px) 94vw, 1000px" width="1760" height="1100" alt="Analiz sekmesi: sistem puanı ve bulunan sorunlar" loading="lazy" decoding="async" ><img src="/img/e-fps.webp" srcset="/img/e-fps-k.webp 900w, /img/e-fps.webp 1760w" sizes="(max-width:700px) 94vw, 1000px" width="1760" height="1100" alt="FPS testi sekmesi: Boost öncesi ve sonrası aynı grafikte" loading="lazy" decoding="async" ><img src="/img/e-test.webp" srcset="/img/e-test-k.webp 900w, /img/e-test.webp 1760w" sizes="(max-width:700px) 94vw, 1000px" width="1760" height="1100" alt="Donanım testi sekmesi: işlemci, ekran kartı, RAM ve çevre birimi testleri" loading="lazy" decoding="async" ><img src="/img/e-bios.webp" srcset="/img/e-bios-k.webp 900w, /img/e-bios.webp 1760w" sizes="(max-width:700px) 94vw, 1000px" width="1760" height="1100" alt="BIOS rehberi sekmesi: anakarta göre adımlar" loading="lazy" decoding="async" ><img src="/img/e-games.webp" srcset="/img/e-games-k.webp 900w, /img/e-games.webp 1760w" sizes="(max-width:700px) 94vw, 1000px" width="1760" height="1100" alt="Oyunlar sekmesi: bulunan oyunlar ve ayarları" loading="lazy" decoding="async" ></div><div class="cubuk">FPS <span>GARAJI</span><button class="anah" role="switch" aria-checked="true" aria-label="Ekranları sırayla göster"></button></div></div><div class="ayak"></div></div>
+  <p class="mon-y" aria-live="off"><b>Cihazını seç, Boost'a bas.</b> Dengeli ya da Yarış modunda hangi ayarların uygulanacağını basmadan önce görürsün.</p>
+</div></section>
 
 <section id="ozellikler"><div class="w">
-  <div class="c"><span class="tag">Özellikler</span><h2>Oyuncu için gereken her şey, tek programda</h2><p class="lead">Forumlarda en çok önerilen ve gerçekten işe yarayan ayarlar; güvenliği azaltan "hileli" ayarlar yok.</p></div>
-  <div class="grid">
-    <div class="card f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Boost <span class="pp">Premium</span></h3><p>Masaüstü veya laptop seç, Dengeli ya da Yarış modunda tek tıkla optimize et. Güç planı, oyun modu, ağ ve gecikme ayarları cihazına göre uygulanır.</p></div>
-    <div class="card f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div><h3>Analiz <span class="pp fr">Ücretsiz</span></h3><p>Bilgisayarını tarar, puan verir. Tek kanal RAM, kapalı XMP, eski sürücü gibi FPS kaybettiren sorunları nedenleriyle listeler.</p></div>
-    <div class="card f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.8V4a2 2 0 1 0-4 0v10.8a4 4 0 1 0 4 0z"/></svg></div><h3>Sistem durumu <span class="pp fr">Ücretsiz</span></h3><p>İşlemci ve ekran kartı sıcaklığı, BIOS'un güncel olup olmadığı (Intel 13./14. nesil ve AM5 için kritik uyarılar), sürücü yaşı.</p></div>
-    <div class="card f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div><h3>FPS testi <span class="pp">Premium</span></h3><p>Ortalama, %1 ve %0.1 düşük FPS ölçümü. Boost öncesi ve sonrası aynı grafikte; oyun üstü canlı FPS göstergesi.</p></div>
-    <div class="card f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9zM9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></div><h3>BIOS rehberi <span class="pp">Premium</span></h3><p>Anakart markana göre XMP/EXPO, Resizable BAR ve daha fazlası; menü yolu ve vurgulu ekran görüntüleriyle adım adım.</p></div>
-    <div class="card f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="3"/><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/></svg></div><h3>Oyunlar ve ayarlar <span class="pp">Premium</span></h3><p>Steam, Epic, Riot, Battle.net, EA, Ubisoft, GOG ve Xbox oyunlarını bulur. Oyun açılınca otomatik performans oturumu, oyun içi ayar önerileri.</p></div>
-    <div class="card f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1"/></svg></div><h3>Ping testi <span class="pp">Premium</span></h3><p>Lag evde mi, hatta mı? Wi-Fi bandı ve hat analiziyle sorunun nerede olduğunu gösterir.</p></div>
-    <div class="card f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg></div><h3>Temizlik ve başlangıç <span class="pp">Premium</span></h3><p>Geçici dosyalar, güncelleme önbelleği, açılışta çalışan gereksiz uygulamalar ve sistem onarımı.</p></div>
-    <div class="card f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></div><h3>Tek tek geri al <span class="pp">Premium</span></h3><p>Uygulanan her ayar zaman çizelgesinde. İstediğini tek tek, istersen hepsini birden geri al.</p></div>
-    <div class="card f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l3-8 5 16 3-8h5"/></svg></div><h3>Donanım Testi <span class="pp fr">Yeni</span></h3><p>Çökme geçmişi, monitör, klavye, fare ve kulaklık testleri ücretsiz. Premium ile işlemci, ekran kartı ve RAM yük altında test edilir: ısınıp yavaşlıyor mu, hata veriyor mu?</p></div>
-    <div class="card f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13l2 2 4-4"/></svg></div><h3>Ekspertiz Raporu <span class="pp">Premium</span></h3><p>Test sonuçları, beklenen değerler, puan ve öneriler tek PDF'te. İkinci el alırken ya da satarken bilgisayarın durumunu göster; story olarak da paylaş.</p></div>
-    <div class="card f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11m0 0-4-4m4 4 4-4"/><path d="M4 16v4h16v-4"/></svg></div><h3>Format sonrası <span class="pp">Premium</span></h3><p>Runtime paketleri, WinRAR, ekran kartı uygulaması, oyun platformları ve eksik sürücüler tek ekrandan kurulur.</p></div>
+  <div class="bas"><span class="k">FPS GARAJI Optimizer ne yapar?</span><h2>Bilgisayarını parça parça<br>oyuna hazırlar</h2></div>
+  <div class="iz">
+    <a class="dk b bel" href="/teknoloji#boost"><span class="pp">Premium</span><img src="/img/cpu.webp" width="1240" height="760" alt="FPS GARAJI logolu işlemci" loading="lazy" decoding="async" ><p><b>Boost.</b> Güç planı, oyun modu, ağ ve gecikme ayarlarını işlemcine ve cihazına göre tek tıkla uygular.</p></a>
+    <a class="dk b bel" href="/teknoloji#fps-testi"><span class="pp">Premium</span><img src="/img/gpu.webp" width="1240" height="760" alt="Çift fanlı ekran kartı" loading="lazy" decoding="async" ><p><b>FPS testi.</b> Ortalama, %1 ve %0.1 düşük FPS'i ölçer; oyun üstünde canlı gösterir.</p></a>
+    <a class="dk bel" href="/teknoloji#bios"><span class="pp">Premium</span><img src="/img/ram.webp" width="960" height="600" alt="RAM modülü" loading="lazy" decoding="async" ><p><b>BIOS rehberi.</b> XMP, EXPO ve Resizable BAR için anakart markana özel yol.</p></a>
+    <a class="dk bel" href="/teknoloji#tumu"><span class="pp">Premium</span><img src="/img/ag.webp" width="960" height="600" alt="Ağ cihazı" loading="lazy" decoding="async" ><p><b>Ping testi.</b> Lag evde mi, hatta mı? Sorunun nerede başladığını gösterir.</p></a>
+    <a class="dk bel" href="/teknoloji#geri-al"><span class="pp">Premium</span><img src="/img/panel.webp" width="960" height="600" alt="Açma kapama anahtarları" loading="lazy" decoding="async" ><p><b>Tek tek seçim.</b> Her ayarın neyi değiştirdiğini görür, istemediğini kapatırsın.</p></a>
   </div>
-
-  <div class="mock" aria-label="Uygulamanın temsili görünümü">
-    <div class="bar"><i></i><i></i><i></i></div>
-    <div class="in">
-      <div class="bst">BOOST</div>
-      <div>
-        <div class="gs"><div class="g"><b>54°C</b><span>İşlemci</span></div><div class="g"><b>42°C</b><span>Ekran kartı</span></div><div class="g"><b>92</b><span>Sistem puanı</span></div></div>
-        <div class="hl"><div><i class="o"></i>Güç planı: Nihai Performans<em>Uygulandı</em></div><div><i class="y"></i>BIOS 20 ay önce çıkmış<em>Güncellemeyi bul</em></div><div><i class="o"></i>Ekran kartı sürücüsü güncel<em>0 ay</em></div></div>
-      </div>
-    </div>
+  <div class="uclu bel">
+    <div><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><p><b>FPS kaybını bulur</b><span>Tek kanal RAM, kapalı XMP, eski sürücü</span></p></div>
+    <div><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4l3-8 5 16 3-8h5"/></svg><p><b>Donanımını test eder</b><span>Isınma, yavaşlama ve hata kontrolü</span></p></div>
+    <div><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg><p><b>Windows'u hafifletir</b><span>Gereksiz uygulamalar ve açılış programları</span></p></div>
   </div>
-  <p class="mnote">Temsili görünüm. Değerler bilgisayarına göre değişir.</p>
+  <div class="boru bel">
+    <div><img src="/img/kalkan.webp" width="1240" height="760" alt="Kalkan" loading="lazy" decoding="async" ><p><b>Oyunun içine girmez.</b> Oyun dosyalarına ve belleğine dokunmaz, yalnızca Windows ayarlarını değiştirir.</p></div>
+    <div><img src="/img/dugme.webp" width="1240" height="760" alt="Açma kapama düğmesi" loading="lazy" decoding="async" ><p><b>Hiçbir şey kalıcı değil.</b> Değişen her ayarın eski değeri saklanır, tek tıkla geri gelir.</p></div>
+  </div>
+  <div class="plat bel"><small>Oyunlarını bu platformlarda kendisi bulur</small><span>Steam</span><span>Epic Games</span><span>Riot</span><span>Battle.net</span><span>EA</span><span>Ubisoft</span><span>GOG</span><span>Xbox</span></div>
 </div></section>
 
-<section id="nasil" style="background:var(--bg2)"><div class="w">
-  <div class="c"><span class="tag">Nasıl çalışır</span><h2>Üç adımda hazır</h2></div>
-  <div class="steps">
-    <div class="card"><h3>Ayıkla ve aç</h3><p>İndirdiğin ZIP'e sağ tıklayıp <b>"Tümünü ayıkla"</b> de, açılan klasördeki <b>FPSGaraji.exe</b>'yi çalıştır. Kurulum gerekmez. Ayarları değiştirebilmek için yönetici izni ister.</p></div>
-    <div class="card"><h3>Analiz et, Boost'a bas</h3><p>Önce bilgisayarın taranır, sonra cihazına uygun ayarlar uygulanır. Öncesinde otomatik geri yükleme noktası oluşturulur.</p></div>
-    <div class="card"><h3>Farkı ölç</h3><p>FPS testini Boost öncesi ve sonrası çalıştır, sonucu aynı grafikte karşılaştır. Beğenmezsen tek tıkla geri al.</p></div>
-  </div>
+<section id="fiyat" class="fiyatlar"><div class="w">
+  <div class="bas"><h2>Önce dene,<br>sonra karar ver</h2><p style="margin-top:22px"><a class="pill" href="/fiyat#ogrenci" data-pill><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg><span>Öğrenciye %30 indirim</span><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p></div>
+  <div class="fsar"><div class="fkart bel"><i class="vida"></i><i class="vida"></i><i class="vida"></i><i class="vida"></i>
+  <h3>FPS GARAJI'nı al</h3><p>Abonelik yok. Bir kez öde, hep kullan.</p>
+  <label class="sec"><input type="radio" name="paket" value="p" checked><span>Premium<b>280 TL</b></span><em>Tek seferlik<br>1 bilgisayar</em></label>
+  <label class="sec"><input type="radio" name="paket" value="s"><span>Premium Sınırsız<b>700 TL</b></span><em>Tek seferlik<br>Sınırsız bilgisayar</em></label>
+  <label class="sec"><input type="radio" name="paket" value="u"><span>Ücretsiz<b>0 TL</b></span><em>Süresiz</em></label>
+  <ul class="flist" data-p="p"><li><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tek tıkla Boost, Dengeli ya da Yarış</span></li><li><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>FPS testi ve oyun üstü gösterge</span></li><li><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Yük ve RAM testi, Ekspertiz Raporu</span></li><li><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Anakartına özel BIOS rehberi</span></li><li><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Oyunlar ve oyun içi ayar önerileri</span></li><li><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ping testi, temizlik, başlangıç yöneticisi</span></li><li><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Her ayarı tek tek seçme ve geri alma</span></li></ul>
+  <ul class="flist" data-p="s" hidden><li><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Premium'daki her şey</span></li><li><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tek key, istediğin kadar bilgisayar</span></li><li><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Masaüstü, laptop ve evdeki diğer bilgisayarlar</span></li></ul>
+  <ul class="flist" data-p="u" hidden><li><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Analiz ve sistem puanı</span></li><li><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Temizleyici: gereksiz uygulamaları kaldırma</span></li><li><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Discord Erişimi (DNS)</span></li><li><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Çökme geçmişi ve ekipman testleri</span></li><li><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sıcaklık, BIOS ve sürücü durumu</span></li><li class="yok"><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span>Boost ve FPS testi</span></li><li class="yok"><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span>BIOS rehberi, oyunlar, ping testi</span></li></ul>
+  <a class="btn gumus" data-p="p" href="https://www.shopier.com/fpsgaraji/52630183" target="_blank" rel="noopener">Premium key al</a>
+  <a class="btn gumus" data-p="s" hidden href="https://www.shopier.com/fpsgaraji/52665755" target="_blank" rel="noopener">Sınırsız key al</a>
+  <a class="btn gumus" data-p="u" hidden data-indir href="https://github.com/fpsgaraji/fpsgaraji.github.io/releases/latest/download/FPSGaraji.zip">Ücretsiz indir</a>
+  <small data-p="p">Ödeme Shopier'de. Key, siparişteki e-postana gelir.</small><small data-p="s" hidden>Ödeme Shopier'de. Key, siparişteki e-postana gelir.</small><small data-p="u" hidden>Kayıt ve kart bilgisi istemez.</small>
+</div></div>
+  <a class="git" href="/fiyat">Ücretsiz ve Premium'u karşılaştır <svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </div></section>
 
-<section><div class="w">
-  <div class="c"><span class="tag">Güven</span><h2>Bilgisayarın emin ellerde</h2><p class="lead">Optimizasyon programlarının kötü ününü biliyoruz. Bu yüzden her şeyi şeffaf yaptık.</p></div>
-  <div class="safe">
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><p><b>Her değişiklik kaydedilir</b><span>Değişen her değerin eskisi saklanır; tek tek ya da toplu geri alınır.</span></p></div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><p><b>Otomatik geri yükleme noktası</b><span>Her uygulamadan önce Windows geri yükleme noktası oluşturulur.</span></p></div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><p><b>Güvenliği azaltan ayar yok</b><span>Defender, Bellek Bütünlüğü veya Spectre korumalarını kapatmayız; nedenini programda açıkça yazarız.</span></p></div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><p><b>"Ne değişir?" her ayarda</b><span>Hangi kayıt defteri değerinin değiştiğini uygulamadan önce görürsün.</span></p></div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><p><b>Kişisel veri gönderilmez</b><span>İnternete yalnızca ping testi, key etkinleştirme ve sürüm kontrolü için bağlanır.</span></p></div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><p><b>Cihazına özel</b><span>Laptop, masaüstü, X3D ve hibrit işlemcileri tanır; uymayan ayarları uygulamaz.</span></p></div>
+<section id="nasil">
+  <div class="w"><div class="bas"><span class="k">Nasıl çalışır?</span><h2>İndir, tara,<br>bas, ölç</h2></div></div>
+  <div class="cetvel">
+    <div class="adim"><b>Programı indir</b><span>ZIP'i ayıkla, FPSGaraji.exe'yi çalıştır. Kurulum gerekmez.</span></div>
+    <div class="adim"><b>Analizi çalıştır</b><span>Donanımını, sürücülerini ve Windows ayarlarını tarar, sorunları nedeniyle listeler.</span></div>
+    <div class="adim"><b>Boost'a bas</b><span>Önce geri yükleme noktası oluşturur, sonra cihazına uyan ayarları uygular.</span></div>
+    <div class="adim"><b>Farkı ölç</b><span>FPS testiyle öncesini ve sonrasını aynı grafikte gör.</span></div>
+    <div class="ray"><div class="dolu"></div><div class="igne"></div></div>
   </div>
-</div></section>
+</section>
 
-<section id="yorumlar" style="display:none"><div class="w">
-  <div class="c"><span class="tag">Değerlendirmeler</span><h2>Alıcılarımız ne diyor?</h2>
-    <p class="lead" id="rv-ozet" style="margin:0 auto"></p></div>
-  <div class="reviews" id="rv-list"></div>
-  <div class="rv-form card">
-    <h3>Değerlendirme yaz</h3>
-    <p class="mut" style="font-size:14px;margin-top:4px">Yalnızca satın alanlar değerlendirebilir. Telefonun ve e-postan yalnızca alıcı olduğunu doğrulamak için kullanılır, <b>yayınlanmaz</b>.</p>
-    <div class="rv-rate" id="rv-rate" aria-label="Puan ver"><span data-s="1">★</span><span data-s="2">★</span><span data-s="3">★</span><span data-s="4">★</span><span data-s="5">★</span></div>
-    <div class="rv-row">
-      <input id="rv-isim" placeholder="İsmin (yorumda görünür)" maxlength="40" autocomplete="name">
-      <input id="rv-email" type="email" placeholder="Siparişteki e-postan" maxlength="120" autocomplete="email">
-    </div>
-    <input id="rv-telefon" type="tel" inputmode="tel" placeholder="Siparişteki cep telefonun (05XX XXX XX XX)" maxlength="20" autocomplete="tel">
-    <textarea id="rv-yorum" placeholder="Programı nasıl buldun? Deneyimini yaz…" maxlength="600"></textarea>
-    <button class="btn pri" id="rv-gonder">Değerlendirmeyi gönder</button>
-    <div class="rv-msg" id="rv-msg"></div>
+<section><div class="w"><div class="izo bel">
+  <img src="/img/isokart.webp" width="1900" height="1180" alt="Boost düğmesine bağlı ekran kartı, işlemci, RAM, disk ve modem" loading="lazy" decoding="async" >
+  <h2>Perde arkasında ne olduğunu gör</h2>
+  <div><p>Hangi ayar neden değişiyor, testler neyi ölçüyor, geri alma nasıl çalışıyor? Hepsini açıkça yazdık.</p><a class="btn gumus" href="/teknoloji">Teknolojiyi incele</a></div>
+</div></div></section>
+
+<section id="yorumlar" hidden>
+  <div class="w"><div class="bas"><span class="k">Değerlendirmeler</span><h2>Alıcılarımız ne diyor?</h2><p class="ozet"></p></div></div>
+  <div class="yser" tabindex="0" aria-label="Değerlendirmeler"></div>
+  <div class="w">
+    <div class="yok-oklar"><button class="ok-b" aria-label="Önceki yorumlar"><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="ok-b" aria-label="Sonraki yorumlar"><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+    <details class="acilir"><summary class="btn cizgi">Değerlendirme yaz</summary>
+      <form class="form" novalidate>
+        <p>Yalnızca satın alanlar değerlendirebilir. Telefonun ve e-postan yalnızca alıcı olduğunu doğrulamak için kullanılır, <b>yayınlanmaz</b>.</p>
+        <div class="puan" role="group" aria-label="Puan ver"><button type="button" aria-label="1 yıldız">★</button><button type="button" aria-label="2 yıldız">★</button><button type="button" aria-label="3 yıldız">★</button><button type="button" aria-label="4 yıldız">★</button><button type="button" aria-label="5 yıldız">★</button></div>
+        <label class="al">İsmin (yorumda görünür)<input name="isim" maxlength="40" autocomplete="name"></label>
+        <div class="iki"><label class="al">Siparişteki e-postan<input name="email" type="email" maxlength="120" autocomplete="email"></label><label class="al">Siparişteki cep telefonun<input name="telefon" type="tel" inputmode="tel" placeholder="05XX XXX XX XX" maxlength="20" autocomplete="tel"></label></div>
+        <label class="al">Yorumun<textarea name="yorum" maxlength="600" placeholder="Programı nasıl buldun?"></textarea></label>
+        <button class="btn mavi" type="submit">Değerlendirmeyi gönder</button><div class="msj" role="status"></div>
+      </form></details>
   </div>
-</div></section>
+</section>
 
-<section id="fiyat" style="background:var(--bg2)"><div class="w">
-  <div class="c"><span class="tag">Fiyat</span><h2>Önce dene, sonra karar ver</h2><p class="lead">Ücretsiz sürümle Analiz, Temizleyici ve Discord Erişimi'ni hemen kullan. Tek tıkla Boost ve tüm özellikler için Premium key al.</p></div>
-  <div class="plans">
-    <div class="card plan"><h3>Ücretsiz</h3><div class="pr">0 TL</div><span style="color:var(--mut)">Süresiz</span>
-      <ul><li>Analiz ve sistem puanı</li><li>Temizleyici: gereksiz Windows uygulamaları ve programlar</li><li>Discord Erişimi (DNS)</li><li>Çökme geçmişi ve ekipman testleri</li><li>Sıcaklık, BIOS ve sürücü durumu</li><li class="no">Boost (tek tıkla optimizasyon)</li><li class="no">FPS testi ve oyun üstü gösterge</li><li class="no">BIOS rehberi, oyunlar, ping, temizlik</li></ul>
-      <a class="btn pri" data-indir href="#">Ücretsiz indir</a></div>
-    <div class="card plan p"><h3>Premium</h3><div class="pr"><span data-fiyat>...</span> <small>tek seferlik</small></div><span style="color:var(--mut)">1 bilgisayar · Abonelik yok</span>
-      <ul><li>Ücretsiz sürümdeki her şey</li><li>Boost: Dengeli / Yarış, tek tıkla optimizasyon</li><li>Tüm ayarlar tek tek seçilebilir</li><li>FPS testi, karşılaştırma, oyun üstü FPS</li><li>Yük ve RAM testi, Ekspertiz Raporu</li><li>Anakartına özel BIOS rehberi</li><li>Oyunlar, oyun oturumu, ayar önerileri</li><li>Ping testi, temizlik, başlangıç yöneticisi</li></ul>
-      <a class="btn prem" data-shopier href="#">Premium key al</a>
-      <small style="color:var(--mut);text-align:center;margin-top:10px">Güvenli ödeme Shopier ile. Key e-postana gönderilir.</small></div>
+<section class="fanli"><img src="/img/fan.webp" width="1000" height="1000" alt="" loading="lazy"><img src="/img/fan.webp" width="1000" height="1000" alt="" loading="lazy">
+  <div class="w"><span class="k">Kaybedecek bir şeyin yok</span><h2>Ücretsiz indir, analizi çalıştır. Uyguladığın her ayarı istediğin an geri al.</h2><div class="cta"><a class="btn gumus " data-indir href="https://github.com/fpsgaraji/fpsgaraji.github.io/releases/latest/download/FPSGaraji.zip">Ücretsiz indir</a></div></div></section>
+
+<section id="sss"><div class="w"><div class="bas"><span class="k">SSS</span><h2>Aklındaki sorular</h2></div><div class="sss"><details><summary>Güvenli mi? Bilgisayarıma zarar verir mi?<svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Program yalnızca Windows'un kendi ayarlarını değiştirir; değişen her değerin eskisini kaydeder ve öncesinde geri yükleme noktası oluşturur. Güvenliği azaltan ayarlar (Defender, Bellek Bütünlüğü, Spectre korumaları) hiç uygulanmaz. Ayrıntılar: <a href="/guvenli-mi">Güvenli mi?</a></p></div></details><details><summary>Ne kadar FPS artışı sağlar?<svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Bilgisayara göre değişir. Ayarları zaten iyi olan bir sistemde fark küçük olur; kapalı XMP, yanlış güç planı veya arka plan kaydı açık olan sistemlerde belirgin olabilir. Bu yüzden programda Boost öncesi ve sonrası ölçen bir FPS testi var. Rakam vaat etmiyoruz, ölçmeni istiyoruz.</p></div></details><details><summary>Güçlü bir bilgisayarım var, bana gerekir mi?<svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Önce ücretsiz Analiz'i çalıştır. Güçlü sistemlerde de XMP'nin kapalı kalması, monitörün 60 Hz'de çalışması ya da eski BIOS sık görülür. Analiz bir şey bulmuyorsa Premium almana gerek olmayabilir.</p></div></details><details><summary>Oyunlarda ban riski var mı?<svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Program oyunların dosyalarına veya belleğine dokunmaz; yalnızca Windows ayarlarını değiştirir. İsteğe bağlı işlemci sıcaklığı sürücüsünü (PawnIO) kurarsan ve bir oyunun hile koruması uyarı verirse, sürücüyü Ayarlar > Uygulamalar'dan kaldırman yeterli.</p></div></details><details><summary>Abonelik mi, tek seferlik mi?<svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Tek seferlik. Bir kez ödersin, key süresiz çalışır.</p></div></details><details id="uyari"><summary>Windows "bilgisayarınızı korudu" diyor, ne yapmalıyım?<svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Bu, Windows SmartScreen'in yeni ve henüz az indirilmiş programlar için gösterdiği standart bir penceredir. Mavi pencerede <b>"Ek bilgi"</b> yazısına, ardından çıkan <b>"Yine de çalıştır"</b> düğmesine tıklaman yeterli. Program indirildikçe Windows onu tanır ve bu uyarı kendiliğinden kalkar.</p></div></details><details id="setup-acilmiyor"><summary>Program açılmıyor, ne yapmalıyım?<svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><ol><li>İndirdiğin ZIP'e sağ tıklayıp <b>"Tümünü ayıkla"</b> de ve <b>FPSGaraji.exe</b>'yi açılan klasörden çalıştır. ZIP'in içinden açma.</li><li>Daha önce <b>FPSGaraji_Setup.exe</b> indirdiysen ve açılmıyorsa onu sil, yerine <a data-indir href="https://github.com/fpsgaraji/fpsgaraji.github.io/releases/latest/download/FPSGaraji.zip">ZIP paketini indir</a> (yaklaşık 50 MB). Program aynıdır, key'in bunda da çalışır. Program zaten kuruluysa yeniden indirmene gerek yok, güncellemeler programın içinden gelir.</li><li>Yine açılmazsa çıkan pencerenin ekran görüntüsünü <a href="mailto:iletisim@fpsgaraji.com">bize gönder</a>, birlikte çözelim. Bilgisayarının güvenlik ayarlarını kapatmana gerek yok.</li></ol></div></details><details><summary>İndirme başlamıyor ya da yarıda kalıyor?<svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Bazı internet sağlayıcılarında GitHub'ın dosya sunucusu yavaş açılabiliyor. Bu durumda programı <a href="/indir/FPSGaraji.zip">yedek bağlantıdan indir</a>; dosya aynıdır. Programın içindeki tek tıkla güncelleme de takılırsa bu yedek adresi kendiliğinden dener.</p></div></details><details><summary>Key kaç bilgisayarda çalışır?<svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Standart key tek bilgisayar içindir; ilk girildiği bilgisayara bağlanır. Sınırsız cihaz key'i istediğin kadar bilgisayarda çalışır. Etkinleştirirken bir kez internet gerekir, sonrasında internetsiz çalışır. İnternet sağlayıcın bağlantıyı engelliyorsa programdaki "İnternetsiz etkinleştir" ile de açabilirsin.</p></div></details><details><summary>Key'imi ne zaman alırım?<svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Shopier'den ödemen onaylandıktan sonra key, siparişte yazdığın e-posta adresine gönderilir. Gelmezse spam klasörünü kontrol et veya <a href="mailto:iletisim@fpsgaraji.com">bize yaz</a>.</p></div></details><details><summary>Bilgisayarımı formatlarsam ya da parça değiştirirsem?<svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Bize sipariş bilgilerinle yaz, key'ini yeni sisteme taşıyalım.</p></div></details><details><summary>Hangi sistemlerde çalışır?<svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>Windows 10 (1809 ve üzeri) ve Windows 11, 64 bit. Masaüstü ve laptopları ayrı tanır. Ayarları değiştirebilmek için yönetici izni gerekir.</p></div></details></div></div></section>
+
+<section><div class="w top">
+  <div class="tk gen bel"><h3>Instagram'da buluşalım</h3><p>Yeni sürümler, ayar ipuçları ve hediye key'ler önce orada paylaşılıyor. Takıldığın yerde DM'den yazabilirsin.</p><a class="btn cizgi" href="https://www.instagram.com/fpsgaraji" target="_blank" rel="noopener"><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>@fpsgaraji</a><img src="/img/e-fps.webp" srcset="/img/e-fps-k.webp 900w, /img/e-fps.webp 1760w" sizes="(max-width:700px) 94vw, 1000px" width="1760" height="1100" alt="" loading="lazy" decoding="async" class="rsm"></div>
+  <div class="tk bel"><h3>Uzman ayarı</h3><p>Uğraşmak istemiyorsan uzaktan bağlanıp ayarları biz yapalım, sen ekrandan izle.</p><a class="btn cizgi" href="/uzman-ayari">Paketleri gör</a><svg class="ik iz-ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></div>
+  <div class="tk bel"><h3>FPS sonuçları</h3><p>Boost öncesi ve sonrası sonucunu gönder, sıralamada yerini al.</p><a class="btn cizgi" href="/sonuclar">Sıralamayı aç</a><svg class="ik iz-ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 21h8M9 18h6"/></svg></div>
+</div></section>
+</main>
+<footer class="altk"><div class="w">
+  <div class="ak-ust">
+    <div class="ak-marka"><a class="marka" href="/"><img src="/img/logo-96.webp" width="40" height="40" alt="" loading="lazy">FPS <span>GARAJI</span></a>
+      <p>Windows'u oyun için ayarlayan, donanımını test eden ve farkı ölçen Türkçe program.</p>
+      <div class="sos"><a href="https://www.instagram.com/fpsgaraji" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a><a href="mailto:iletisim@fpsgaraji.com" aria-label="E-posta"><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a></div></div>
+    <div><b>Ürün</b><a href="/teknoloji">Teknoloji</a><a href="/fiyat">Fiyat</a><a data-indir href="https://github.com/fpsgaraji/fpsgaraji.github.io/releases/latest/download/FPSGaraji.zip">Ücretsiz indir</a><a href="/indir/UygulamaSilici.bat" download="UygulamaSilici.bat">Uygulama Silici</a><a href="/uzman-ayari">Uzman ayarı</a></div>
+    <div><b>Yardım</b><a href="/kurulum">Kurulum</a><a href="/rehberler/">Rehberler</a><a href="/oyunlar/">Oyun ayarları</a><a href="/#sss">Sık sorulanlar</a><a href="/#setup-acilmiyor">Program açılmıyor</a><a href="/guvenli-mi">Güvenli mi?</a></div>
+    <div><b>Topluluk</b><a href="/sonuclar">FPS sonuçları</a><a href="/#yorumlar">Yorumlar</a><a href="https://www.instagram.com/fpsgaraji" target="_blank" rel="noopener">Instagram</a><a href="mailto:iletisim@fpsgaraji.com">E-posta</a></div>
+    <div><b>Yasal</b><a href="/mesafeli-satis.html">Mesafeli satış sözleşmesi</a><a href="/iade.html">İptal ve iade</a><a href="/gizlilik.html">Gizlilik ve KVKK</a></div>
   </div>
-  <div class="ogr card">
-    <div class="oi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div>
-    <div class="ot"><b>Öğrenciye %30 indirim</b><span>Öğrenciysen Premium'u %30 indirimle alabilirsin. İndirimini bize DM üzerinden talep edebilirsin.</span></div>
-    <a class="btn pri" data-dm href="#">Talep et</a>
-  </div>
-</div></section>
-
-<section id="sss"><div class="w">
-  <div class="c"><span class="tag">SSS</span><h2>Sık sorulan sorular</h2></div>
-  <div class="faq">
-    <details><summary>Güvenli mi? Bilgisayarıma zarar verir mi?</summary><p>Program yalnızca Windows'un kendi ayarlarını değiştirir; değişen her değerin eskisini kaydeder ve öncesinde geri yükleme noktası oluşturur. Güvenliği azaltan ayarlar (Defender, Bellek Bütünlüğü, Spectre korumaları) hiç uygulanmaz.</p></details>
-    <details><summary>Ne kadar FPS artışı sağlar?</summary><p>Bilgisayara göre değişir. Ayarları zaten iyi olan bir sistemde fark küçük olur; kapalı XMP, yanlış güç planı veya arka plan kaydı açık olan sistemlerde belirgin olabilir. Bu yüzden programda Boost öncesi ve sonrası ölçen bir FPS testi var. Rakam vaat etmiyoruz, ölçmeni istiyoruz.</p></details>
-    <details id="uyari"><summary>Windows "bilgisayarınızı korudu" diyor, ne yapmalıyım?</summary><p>Bu, Windows SmartScreen'in yeni ve henüz az indirilmiş programlar için gösterdiği standart bir penceredir. Mavi pencerede <b>"Ek bilgi"</b> yazısına, ardından çıkan <b>"Yine de çalıştır"</b> düğmesine tıklaman yeterli. Program indirildikçe Windows onu tanır ve bu uyarı kendiliğinden kalkar.</p></details>
-    <details id="setup-acilmiyor"><summary>Program açılmıyor, ne yapmalıyım?</summary>
-      <ol>
-        <li>İndirdiğin ZIP'e sağ tıklayıp <b>"Tümünü ayıkla"</b> de ve <b>FPSGaraji.exe</b>'yi açılan klasörden çalıştır. ZIP'in içinden açma.</li>
-        <li>Daha önce <b>FPSGaraji_Setup.exe</b> indirdiysen ve açılmıyorsa onu sil, yerine <a data-indir href="#">ZIP paketini indir</a> (yaklaşık 50 MB). Program aynıdır, key'in bunda da çalışır. Program zaten kuruluysa yeniden indirmene gerek yok, güncellemeler programın içinden gelir.</li>
-        <li>Yine açılmazsa çıkan pencerenin ekran görüntüsünü <a data-eposta href="#">bize gönder</a>, birlikte çözelim. Bilgisayarının güvenlik ayarlarını kapatmana gerek yok.</li>
-      </ol></details>
-    <details><summary>İndirme başlamıyor ya da yarıda kalıyor?</summary><p>Bazı internet sağlayıcılarında GitHub'ın dosya sunucusu yavaş açılabiliyor. Bu durumda programı <a href="/indir/FPSGaraji.zip">yedek bağlantıdan indir</a>; dosya aynıdır. Programın içindeki tek tıkla güncelleme de takılırsa bu yedek adresi kendiliğinden dener.</p></details>
-    <details><summary>Key kaç bilgisayarda çalışır?</summary><p>Standart key tek bilgisayar içindir; ilk girildiği bilgisayara bağlanır. Sınırsız cihaz key'i istediğin kadar bilgisayarda çalışır. Etkinleştirirken bir kez internet gerekir, sonrasında internetsiz çalışır. İnternet sağlayıcın bağlantıyı engelliyorsa programdaki "İnternetsiz etkinleştir" ile de açabilirsin.</p></details>
-    <details><summary>Key'imi ne zaman alırım?</summary><p>Shopier'den ödemen onaylandıktan sonra key, siparişte yazdığın e-posta adresine gönderilir. Gelmezse spam klasörünü kontrol et veya <a data-eposta href="#">bize yaz</a>.</p></details>
-    <details><summary>Bilgisayarımı formatlarsam ya da parça değiştirirsem?</summary><p>Bize sipariş bilgilerinle yaz, key'ini yeni sisteme taşıyalım.</p></details>
-    <details><summary>Hangi sistemlerde çalışır?</summary><p>Windows 10 (1809 ve üzeri) ve Windows 11, 64 bit. Masaüstü ve laptopları ayrı tanır. Ayarları değiştirebilmek için yönetici izni gerekir.</p></details>
-    <details><summary>Oyunlarda ban riski var mı?</summary><p>Program oyunların dosyalarına veya belleğine dokunmaz; yalnızca Windows ayarlarını değiştirir. İsteğe bağlı işlemci sıcaklığı sürücüsünü (PawnIO) kurarsan ve bir oyunun hile koruması uyarı verirse, sürücüyü Ayarlar > Uygulamalar'dan kaldırman yeterli.</p></details>
-  </div>
-</div></section>
-
-<section class="final"><div class="w">
-  <h2>Hazırsan başlayalım.</h2><p class="lead" style="margin:0 auto">Ücretsiz indir, Analiz'i çalıştır, farkı gör.</p>
-  <div class="cta"><a class="btn pri" data-indir href="#">Ücretsiz indir</a><a class="btn prem" data-shopier href="#">Premium key al</a></div>
-</div></section>
-
-<footer><div class="w">
-  <span>© <span data-yil></span> FPS GARAJI · <a data-eposta href="#"></a></span>
-  <div class="links"><a href="mesafeli-satis.html">Mesafeli Satış Sözleşmesi</a><a href="iade.html">İptal ve İade</a><a href="gizlilik.html">Gizlilik ve KVKK</a></div>
+  <div class="ak-alt"><span>© <span data-yil>2027</span> FPS GARAJI</span><span>Oyun ve marka adları sahiplerine aittir; FPS GARAJI bu firmalarla bağlantılı değildir.</span></div>
+  <div class="dev" aria-hidden="true">FPS GARAJI</div>
 </div></footer>
-
-<!-- Linkleri aşağıdaki betik atar; bu düğme betikten önce durmalı -->
-<a class="fdl" data-indir href="#" aria-label="FPS GARAJI indir">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
-  <span>İndir</span>
-</a>
-
-<script>
-document.querySelectorAll('[data-indir]').forEach(a => a.href = AYAR.indir);
-document.querySelectorAll('[data-shopier]').forEach(a => { a.href = AYAR.shopier; a.target = '_blank'; a.rel = 'noopener'; });
-document.querySelectorAll('[data-dm]').forEach(a => { a.href = AYAR.dm; a.target = '_blank'; a.rel = 'noopener'; });
-document.querySelectorAll('[data-fiyat]').forEach(e => e.textContent = AYAR.fiyat);
-document.querySelectorAll('[data-surum]').forEach(e => e.textContent = AYAR.surum);
-document.querySelectorAll('[data-eposta]').forEach(a => { a.href = 'mailto:' + AYAR.eposta; if (!a.textContent) a.textContent = AYAR.eposta; });
-document.querySelectorAll('[data-yil]').forEach(e => e.textContent = new Date().getFullYear());
-// fpsgaraji.com/#setup-acilmiyor gibi bağlantılarda soru açık gelsin
-{
-  const s = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
-  if (s && s.matches('.faq details')) {
-    s.open = true;
-    // yorumlar sonradan yüklenip sayfayı kaydırıyor: ziyaretçi dokunana kadar (en çok 6 sn) soruda kal
-    const git = () => s.scrollIntoView({ behavior: 'instant' });
-    const r = new ResizeObserver(git), dur = () => r.disconnect();
-    git(); r.observe(document.body);
-    ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(o => addEventListener(o, dur, { once: true, passive: true }));
-    setTimeout(dur, 6000);
-  }
-}
-</script>
-
-<script>
-(function () {
-  var API = 'https://fpsgaraji-lisans.fpsgaraji.workers.dev';
-  var sec = document.getElementById('yorumlar');
-  var listEl = document.getElementById('rv-list');
-  var ozetEl = document.getElementById('rv-ozet');
-  var rate = document.getElementById('rv-rate');
-  var puan = 0;
-  function paintTo(n){ [].forEach.call(rate.children, function(s){ s.classList.toggle('on', +s.dataset.s <= n); }); }
-  [].forEach.call(rate.children, function(st){ st.onclick = function(){ puan = +st.dataset.s; paintTo(puan); }; st.onmouseenter = function(){ paintTo(+st.dataset.s); }; });
-  rate.onmouseleave = function(){ paintTo(puan); };
-  function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
-  function stars(n){ return '★★★★★'.slice(0,n) + '<span class="e">' + '★★★★★'.slice(0,5-n) + '</span>'; }
-  function ay(d){ try { return new Date(d).toLocaleDateString('tr-TR',{year:'numeric',month:'long'}); } catch(e){ return ''; } }
-  function val(id){ return document.getElementById(id).value.trim(); }
-  function render(d){
-    sec.style.display = '';
-    var nav = document.getElementById('rv-nav'); if (nav) nav.style.display = '';
-    ozetEl.innerHTML = d.sayi > 0
-      ? '<b style="color:#ffb020;letter-spacing:2px">' + stars(Math.round(d.ortalama)) + '</b> ' + d.ortalama + ' / 5 · ' + d.sayi + ' değerlendirme'
-      : 'İlk değerlendirmeyi sen yaz.';
-    listEl.innerHTML = (d.degerlendirmeler || []).map(function(r){
-      return '<div class="rev"><div class="rh"><b>' + esc(r.isim) + '</b><span class="vf">✓ Doğrulanmış alıcı</span></div>'
-        + '<div class="rs">' + stars(r.puan) + '</div><p>' + esc(r.yorum) + '</p><span class="rd">' + ay(r.tarih) + '</span></div>';
-    }).join('');
-  }
-  fetch(API + '/degerlendirmeler').then(function(r){ return r.json(); }).then(function(d){ if (d && d.ok) render(d); }).catch(function(){});
-  document.getElementById('rv-gonder').onclick = async function(){
-    var msg = document.getElementById('rv-msg'), btn = this;
-    if (!puan) { msg.className = 'rv-msg err'; msg.textContent = 'Önce yıldızla puan ver.'; return; }
-    btn.disabled = true; msg.className = 'rv-msg'; msg.textContent = 'Gönderiliyor…';
-    try {
-      var r = await fetch(API + '/degerlendirme', { method:'POST', headers:{'content-type':'application/json'}, body: JSON.stringify({ isim: val('rv-isim'), email: val('rv-email'), telefon: val('rv-telefon'), yorum: val('rv-yorum'), puan: puan }) });
-      var d = await r.json();
-      msg.className = 'rv-msg ' + (d.ok ? 'ok' : 'err');
-      msg.textContent = d.ok ? d.message : (d.error || 'Gönderilemedi.');
-      if (d.ok) { ['rv-isim','rv-email','rv-telefon','rv-yorum'].forEach(function(i){ document.getElementById(i).value=''; }); puan = 0; paintTo(0); }
-    } catch (e) { msg.className = 'rv-msg err'; msg.textContent = 'Bağlantı kurulamadı, az sonra tekrar dene.'; }
-    btn.disabled = false;
-  };
-})();
-</script>
+<a class="btn gumus fdl" id="fdl" data-indir href="https://github.com/fpsgaraji/fpsgaraji.github.io/releases/latest/download/FPSGaraji.zip"><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>İndir</a>
+<aside class="teklif" id="teklif" hidden aria-label="Öğrenci indirimi">
+  <button class="kapat" aria-label="Kapat"><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <div><span>Öğrenciye</span><b>%30 indirim</b><a class="btn beyaz sm" href="https://ig.me/m/fpsgaraji" target="_blank" rel="noopener">DM'den iste</a></div>
+  <img src="/img/kasa.webp" width="520" height="578" alt="" loading="lazy">
+</aside>
+<div class="destek" id="destek">
+  <div class="destek-k" id="destek-k" hidden><b>Nasıl yardımcı olalım?</b>
+    <a href="https://ig.me/m/fpsgaraji" target="_blank" rel="noopener"><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span>Instagram'dan yaz<small>@fpsgaraji</small></span></a>
+    <a href="mailto:iletisim@fpsgaraji.com"><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>E-posta gönder<small>iletisim@fpsgaraji.com</small></span></a>
+    <a href="/kurulum"><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M19 19v2H6"/></svg><span>Kurulum adımları<small>İndirme, açma, key girme</small></span></a>
+    <a href="/#sss"><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg><span>Sık sorulan sorular<small>Güvenlik, key, iade</small></span></a></div>
+  <button id="destek-b" aria-label="Destek" aria-expanded="false" aria-controls="destek-k"><svg class="ik a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><svg class="ik k" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+</div>
+<div class="perde" id="perde" hidden><div class="kutu" role="dialog" aria-modal="true" aria-labelledby="kutu-b"><button class="kapat" aria-label="Kapat"><svg class="ik " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div id="kutu-i"></div></div></div>
+<script>window.AYAR={"api":"https://fpsgaraji-lisans.fpsgaraji.workers.dev","eposta":"iletisim@fpsgaraji.com","indir":"https://github.com/fpsgaraji/fpsgaraji.github.io/releases/latest/download/FPSGaraji.zip","yedek":"/indir/FPSGaraji.zip","kampanya":null,"cekilis":null}</script>
+<script src="/site.js?v=9297a628" defer></script>
 </body>
 </html>
